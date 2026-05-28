@@ -1,4 +1,4 @@
-package br.itb.projeto.logym.model.repository;
+package br.itb.projeto.logym.repository;
 
 import java.util.Optional;
 

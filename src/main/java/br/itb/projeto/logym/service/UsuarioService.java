@@ -16,7 +16,7 @@ import org.springframework.web.multipart.MultipartFile;
 
 import br.itb.projeto.logym.dto.UsuarioDTO;
 import br.itb.projeto.logym.model.entity.Usuario;
-import br.itb.projeto.logym.model.repository.UsuarioRepository;
+import br.itb.projeto.logym.repository.UsuarioRepository;
 
 @Service
 public class UsuarioService implements UserDetailsService {

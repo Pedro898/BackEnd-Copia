@@ -6,7 +6,7 @@ import java.util.List;
 import org.springframework.stereotype.Service;
 
 import br.itb.projeto.logym.model.entity.Mensagem;
-import br.itb.projeto.logym.model.repository.MensagemRepository;
+import br.itb.projeto.logym.repository.MensagemRepository;
 
 @Service
 public class MensagemService {

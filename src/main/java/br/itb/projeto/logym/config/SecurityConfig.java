@@ -27,6 +27,7 @@ public class SecurityConfig {
             .csrf(AbstractHttpConfigurer::disable)
             .cors(Customizer.withDefaults())
             .authorizeHttpRequests(auth -> auth
+                .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                 .requestMatchers(HttpMethod.POST, "/usuarios", "/usuarios/create").permitAll()
                 .requestMatchers(HttpMethod.POST, "/auth/login", "/login").permitAll()
                 .anyRequest().authenticated()
